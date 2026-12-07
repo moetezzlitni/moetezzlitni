@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="420" viewBox="0 0 1500 420" role="img" aria-labelledby="title description">
+  <title id="title">Moetez — building useful digital tools</title>
+  <desc id="description">A deep violet night sky with orbital rings, stars, and a glowing blue planet.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d1d"/>
+      <stop offset="0.55" stop-color="#171438"/>
+      <stop offset="1" stop-color="#102c47"/>
+    </linearGradient>
+    <radialGradient id="planet" cx="36%" cy="28%" r="75%">
+      <stop offset="0" stop-color="#9df4ff"/>
+      <stop offset="0.38" stop-color="#429ce8"/>
+      <stop offset="1" stop-color="#6654d9"/>
+    </radialGradient>
+    <linearGradient id="orbit" x1="0" x2="1">
+      <stop offset="0" stop-color="#58e6f2" stop-opacity="0"/>
+      <stop offset="0.48" stop-color="#73dcff" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#c48aff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1500" height="420" rx="28" fill="url(#background)"/>
+  <g fill="#d9f6ff">
+    <circle cx="109" cy="73" r="2" opacity=".8"/><circle cx="205" cy="315" r="1.5" opacity=".7"/>
+    <circle cx="387" cy="102" r="1.5" opacity=".8"/><circle cx="486" cy="354" r="2" opacity=".6"/>
+    <circle cx="704" cy="64" r="1.5" opacity=".7"/><circle cx="859" cy="326" r="1.5" opacity=".6"/>
+    <circle cx="1011" cy="92" r="2" opacity=".8"/><circle cx="1299" cy="75" r="1.5" opacity=".7"/>
+    <circle cx="1381" cy="303" r="2" opacity=".7"/><circle cx="1185" cy="354" r="1.4" opacity=".8"/>
+  </g>
+  <circle cx="1182" cy="207" r="105" fill="#4ea8ff" opacity=".18" filter="url(#glow)"/>
+  <circle cx="1182" cy="207" r="78" fill="url(#planet)"/>
+  <ellipse cx="1182" cy="207" rx="178" ry="48" fill="none" stroke="url(#orbit)" stroke-width="2.5" transform="rotate(-17 1182 207)"/>
+  <ellipse cx="1182" cy="207" rx="223" ry="80" fill="none" stroke="#9a8aff" stroke-opacity=".25" stroke-width="1.2" transform="rotate(17 1182 207)"/>
+  <circle cx="1008" cy="164" r="5" fill="#a5f5ff"/>
+  <circle cx="1358" cy="252" r="4" fill="#cdaaff"/>
+  <path d="M1040 207c37-32 77-49 125-50" fill="none" stroke="#d3fbff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+  <text x="112" y="166" fill="#92eaff" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="5">WEB · LEARNING · DEVELOPER TOOLS</text>
+  <text x="104" y="245" fill="#f3f6ff" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="750" letter-spacing="1">BUILDING USEFUL</text>
+  <text x="104" y="315" fill="#f3f6ff" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="750" letter-spacing="1">DIGITAL EXPERIENCES</text>
+  <rect x="108" y="352" width="78" height="4" rx="2" fill="#64e4ef"/>
+  <rect x="194" y="352" width="38" height="4" rx="2" fill="#9b86ff"/>
+</svg>
+
