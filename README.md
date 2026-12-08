@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/moetezzlitni/moetezzlitni/main/assets/profile-banner.svg" alt="Moetez — web, learning, and developer tools" width="100%" />
+  <img src="https://raw.githubusercontent.com/moetezzlitni/moetezzlitni/main/assets/profile-banner.gif" alt="Moetez — web, learning, and developer tools" width="100%" />
 </p>
 
 <h1 align="center">Hi, I'm @moetezzlitni 👋</h1>
